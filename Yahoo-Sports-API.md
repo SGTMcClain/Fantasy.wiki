@@ -1,0 +1,1 @@
+[Original Yahoo Fantasy Documentation](https://developer.yahoo.com/fantasysports/guide/)
